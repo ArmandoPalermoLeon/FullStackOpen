@@ -1,13 +1,69 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>exampleapp</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Plants - Journal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="stylesheet" href="src/styles.css">
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body grain text-ink>
+    <div class="flex min-h-screen">
+      <!-- Sidebar -->
+      <aside class="w-64 bg-white/60 backdrop-blur-xl border-r border-fern/20 p-6 flex flex-col sticky top-0 h-screen">
+        <!-- Logo -->
+        <div class="flex items-center gap-3 mb-10">
+          <div class="w-11 h-11 rounded-2xl bg-linear-to-br from-fern to-moss flex items-center justify-center text-2xl shadow-lg shadow-fern/30 animate-sway">
+          </div>
+          <div>
+            <h1 class="font-display font-extrabold text-xl leading-none">Plants</h1>
+            <p class="text-xs text-moss/70 mt-0.5">your garden</p>
+          </div>
+        </div>
+        <!-- The nav, here we use the aria-current="page" + the aria-[current=page]: variant lets us style the active item-->
+        <nav class="flex flex-col gap-1">
+          <a href="#" aria-current="page" class="group flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 
+                text-ink/60 hover:bg-peach/30 hover:text-ink
+                aria-[current=page]:bg-linear-to-br aria-[current=page]:from-peach/60 aria-[current=page]:to-rose/40
+                aria-[current=page]:text-ink aria-[current=page]:shadow-sm aria-[current=page]:font-semibold">
+            <span class="text-lg group-hover:scale-110 transition-transform">💐</span>
+            <span class="test-sm">My Plants</span>
+          </a>
+          <a href="#" class="group flex items-center gap-3 px-4 py-3 rounded-xl text-ink/60 hover:bg-peach/30 hover:text-ink transition-all duration-300">
+            <span class="text-lg group-hover:scale-110 transition-transform">💧</span>
+            <span class="text-sm">Watering</span>
+          </a>
+          <a href="#" class="group flex items-center gap-3 px-4 py-3 rounded-xl text-ink/60 hover:bg-peach/30 hover:text-ink transition-all duration-300">
+            <span class="text-lg group-hover:scale-110 transition-transform">📔</span>  
+            <span class="text-sm">Journal</span>
+          </a>
+          <a href="#" class="group flex items-center gap-3 px-4 py-3 rounded-xl text-ink/60 hover:bg-peach/30 hover:text-ink transition-all duration-300">
+            <span class="text-lg group-hover:scale-110 transition-transform">🇮🇱</span>
+            <span class="text-sm">Discover</span>
+          </a>
+          <a href="#" class="group flex items-center gap-3 px-4 py-3 rounded-xl text-ink/60 hover:bg-peach/30 hover:text-ink transition-all duration-300">
+            <span class="text-lg group-hover:scale-110 transition-transform">⚙️</span>
+            <span class="text-sm">Settings</span>
+          </a>
+        </nav>
+        <div class="mt-auto p-4 rounded-2xl bg-gradient-to-br from-moss to-fern text-white relative overflow-hidden"> 
+          <div class="abolute -top-4 -right-4 w-20 h-20 bg-white/10 rounded-full blur-xl"></div>
+          <p class="text-xs opacity-80 relative">Daily Streak</p>
+          <p class="font-display text-3xl font-bold relative">12</p>
+          <p class="text-xs opacity-80 mt-1 relative">Keep it going</p>
+        </div>
+      </aside>
+      <!-- main -->
+      <main class="flex-1 p-10 max-w-6xl">
+        <header class="flex items-center justify-between mb-10 animate-fade-up">
+          <div>
+            <p class="text-sm text-moss font-semibold tracking-wider uppercase">Saturday, April 25</p>
+            <p class="text-sm text-moss font-bold uppercase">Finishing the rest later :/</p>
+          </div>
+        </header>
+      </main>
+    </div>
   </body>
 </html>
+
