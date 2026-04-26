@@ -26,4 +26,4 @@ function ReactionButton({ onClick, children }) {
   return (
     <button onClick={onClick}>{children}</button>
   );
-}
+} 
